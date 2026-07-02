@@ -1,0 +1,13 @@
+.env
+._.*
+predict*.md
+*.pyc
+
+.venv/
+.uv/
+data/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+
